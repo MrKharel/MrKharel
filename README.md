@@ -39,6 +39,3 @@ I'm a **high school student** with a passion for **front-end development** . Cur
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=[your-username]&theme=radical" />
 </div>
-
----
-Python       4 hrs 20 mins   ██████░░░░░░░░░░░░░░░░░░   21.6%
